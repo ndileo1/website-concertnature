@@ -1,6 +1,10 @@
 ---
 title: "Concert Nature"
 
+# Book d'artiste affiché à côté du texte d'intro (laisser vide pour le masquer)
+presskit_pdf: "/book/PressKitConcertNature.pdf"
+presskit_cover: "/images/presskit-cover.jpg"
+
 cascade:
   featured_image: '/images/header 11.png'
 ---
